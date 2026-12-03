@@ -7,11 +7,13 @@ export default defineConfig({
     host: true,
     port: 7001,
     strictPort: true,
+    allowedHosts: ['thenira.fazemii01.dev'],
   },
   preview: {
     host: true,
     port: 7001,
     strictPort: true,
+    allowedHosts: ['thenira.fazemii01.dev'],
   },
   build: {
     target: 'esnext',
